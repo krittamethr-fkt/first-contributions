@@ -1,0 +1,28 @@
+{
+  "keywords": [
+    "AI",
+    "artificial intelligence",
+    "machine learning",
+    "LLM",
+    "open source",
+    "automation",
+    "supply chain",
+    "food tech",
+    "logistics",
+    "developer tools",
+    "API",
+    "cloud",
+    "infrastructure",
+    "startup",
+    "innovation"
+  ],
+  "sources": {
+    "hacker_news": true,
+    "github_trending": true,
+    "product_hunt": true
+  },
+  "channel_info": {
+    "name": "internal-tech-innovation-team",
+    "description": "Automated morning digest at 9am Bangkok time"
+  }
+}
